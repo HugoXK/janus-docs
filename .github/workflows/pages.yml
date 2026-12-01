@@ -28,7 +28,6 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
-          cname: docs.janus.hugoxk.online
       - uses: actions/upload-pages-artifact@v3
         with:
           path: src/site/janus
